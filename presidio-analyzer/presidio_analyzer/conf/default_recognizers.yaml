@@ -183,6 +183,11 @@ recognizers:
   - name: UrlRecognizer
     type: predefined
 
+  - name: FlairRecognizer
+    supported_languages:
+    - en
+    type: predefined
+
   - name: InVoterRecognizer
     type: predefined
     enabled: false
